@@ -36,7 +36,7 @@ Checkout modernization · E-Office & Scheduler · Pars Center marketplace · Sai
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/ali-bayat-mokhtari-4b38b9139/) · [GitHub](https://github.com/alibayatmokhtari) · [Email](mailto:ali.bayatmokhtari96@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ali-bayat-mokhtari/) · [GitHub](https://github.com/alibayatmokhtari) · [Email](mailto:ali.bayatmokhtari96@gmail.com)
 
 ## Portfolio
 

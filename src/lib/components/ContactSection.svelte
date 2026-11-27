@@ -88,7 +88,7 @@
     </a>
     <div class="social-links">
       <a
-        href="https://www.linkedin.com/in/ali-bayat-mokhtari-4b38b9139/"
+        href="https://www.linkedin.com/in/ali-bayat-mokhtari/"
         target="_blank"
         rel="noreferrer"
       >
