@@ -1,10 +1,10 @@
 # Ali Bayat Mokhtari
 
-### Senior Frontend Engineer · Software Engineer
+### Senior Software Engineer · Frontend specialist
 
 Building scalable products through thoughtful engineering.
 
-I’m a frontend engineer with 8+ years of experience building web applications across fintech, B2B, enterprise, and AI. I enjoy modernizing complex products, shaping frontend architecture, and helping teams deliver software they can maintain with confidence.
+I’m a senior software engineer with 8+ years of experience building web applications across fintech, B2B, enterprise, and AI, with a focus on frontend engineering. I enjoy modernizing complex products, shaping frontend architecture, and helping teams deliver software they can maintain with confidence.
 
 ## Experience
 

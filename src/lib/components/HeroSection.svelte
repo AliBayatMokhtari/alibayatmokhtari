@@ -5,7 +5,7 @@
 <section class="hero section-wrap">
   <div class="hero-copy">
     <p class="eyebrow">
-      <span class="status-dot"></span> SENIOR FRONTEND ENGINEER
+      <span class="status-dot"></span> SENIOR SOFTWARE ENGINEER
       <span class="eyebrow-divider">/</span> TEHRAN, IRAN
     </p>
     <h1>

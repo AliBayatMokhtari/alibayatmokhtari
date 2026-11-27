@@ -25,15 +25,15 @@
 </script>
 
 <svelte:head>
-  <title>Ali Bayat Mokhtari — Senior Frontend Engineer</title>
+  <title>Ali Bayat Mokhtari — Senior Software Engineer</title>
   <meta
     name="description"
-    content="Ali Bayat Mokhtari is a senior frontend engineer building scalable products through thoughtful engineering across fintech, B2B, enterprise, and AI."
+    content="Ali Bayat Mokhtari is a senior software engineer specializing in frontend engineering across fintech, B2B, enterprise, and AI."
   />
   <meta name="theme-color" content={lightTheme ? "#f7f3ec" : "#0d1728"} />
   <meta
     property="og:title"
-    content="Ali Bayat Mokhtari — Senior Frontend Engineer"
+    content="Ali Bayat Mokhtari — Senior Software Engineer"
   />
   <meta
     property="og:description"

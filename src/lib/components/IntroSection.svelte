@@ -10,9 +10,10 @@
     </h2>
     <div class="intro-detail">
       <p>
-        I’m a frontend engineer with 8+ years of experience making complex
-        products feel clear and dependable. My work spans high-traffic payments,
-        enterprise workflows, B2B marketplaces, and AI services.
+        I’m a senior software engineer with 8+ years of experience making
+        complex products feel clear and dependable, specializing in frontend
+        engineering. My work spans high-traffic payments, enterprise workflows,
+        B2B marketplaces, and AI services.
       </p>
       <p>
         I care about the details behind a good experience: a codebase a team can
