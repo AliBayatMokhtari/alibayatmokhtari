@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { PUBLIC_CONTACT_MODE } from "$app/env/public";
+  import { resolve } from "$app/paths";
   import SectionLabel from "./SectionLabel.svelte";
 
   type InquiryType =
@@ -26,7 +28,21 @@
     submitting = true;
 
     try {
-      const response = await fetch("/api/contact", {
+      if (PUBLIC_CONTACT_MODE === "mailto") {
+        const subject = encodeURIComponent(
+          `${form.inquiryType} — ${form.name}`,
+        );
+        const body = encodeURIComponent(
+          `Name: ${form.name}\nEmail: ${form.email}\nCompany: ${form.company || "Not provided"}\n\n${form.message}`,
+        );
+        window.location.href = `mailto:ali.bayatmokhtari96@gmail.com?subject=${subject}&body=${body}`;
+        feedback =
+          "Your email app should open with your message ready to send.";
+        feedbackKind = "success";
+        return;
+      }
+
+      const response = await fetch(resolve("/api/contact"), {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify(form),

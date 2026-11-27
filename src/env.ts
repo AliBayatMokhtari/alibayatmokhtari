@@ -1,6 +1,12 @@
 import { defineEnvVars } from "@sveltejs/kit/env";
 
 export const variables = defineEnvVars({
+  PUBLIC_CONTACT_MODE: {
+    public: true,
+    description:
+      "Use mailto fallback for static hosting or the API when running with a server",
+    schema: (value) => value ?? "api",
+  },
   SMTP_HOST: {
     description: "SMTP hostname used to deliver contact requests",
     schema: (value) => value ?? "",

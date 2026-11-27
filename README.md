@@ -1,47 +1,43 @@
-# Ali Bayat Mokhtari — Portfolio
+# Ali Bayat Mokhtari
 
-A responsive SvelteKit portfolio and public contact API.
+### Senior Frontend Engineer · Software Engineer
 
-## Run locally
+Building scalable products through thoughtful engineering.
 
-```sh
-npm install
-cp .env.example .env
-npm run dev
-```
+I’m a frontend engineer with 8+ years of experience building web applications across fintech, B2B, enterprise, and AI. I enjoy modernizing complex products, shaping frontend architecture, and helping teams deliver software they can maintain with confidence.
 
-Set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, and `SMTP_FROM` in `.env` to a working SMTP account. Messages are delivered to `ali.bayatmokhtari96@gmail.com`. The sender address must be accepted by your SMTP provider. Port 465 uses TLS; other ports use STARTTLS as negotiated by Nodemailer.
+## Experience
 
-## Contact API
+- **Senior Frontend Engineer · Snapp! Pay** — Apr 2024–Present
+  - Shopping, Wallet, and Checkout experiences for online and in-store products.
+  - Modernizing Checkout with TypeScript and Vite; maintaining shared libraries and developer tools.
+- **Senior Frontend Engineer · Rayvarz Software Engineering Company** — Mar 2021–Mar 2024
+  - Team Lead and Technical Lead for E-Office; frontend lead for Pars Center B2B marketplace.
+  - Designed frontend infrastructure for scheduling and resource management.
+- **Senior Frontend Engineer · Saiwa AI (part time)** — Sep 2022–Dec 2022
+  - Built dynamic pricing and resource estimation experiences and integrated PayPal payments.
+- **Frontend Engineer · Khorasan Mahak Charity** — Jan 2019–Jan 2021
+  - Developed patient support and fundraising applications for children with cancer.
 
-`POST /api/contact` accepts JSON and is also used by the website form. Cross-origin requests are allowed for external clients.
+## Technical focus
 
-```json
-{
-  "name": "Jane Smith",
-  "email": "jane@example.com",
-  "company": "Example Co",
-  "inquiryType": "Job Opportunity",
-  "message": "I'd like to talk about a senior frontend role."
-}
-```
+**Languages:** JavaScript, TypeScript  
+**Frontend:** React, Next.js, Vue.js  
+**Engineering:** Frontend architecture, technical leadership, developer tooling, code quality, performance
 
-`inquiryType` must be one of `Job Opportunity`, `Freelance Project`, `Consulting`, `Collaboration`, or `Other`. The optional `website` honeypot field must be empty.
+## Education
 
-- `201`: message accepted for delivery (`{ "ok": true, "message": "..." }`)
-- `400`: invalid JSON or fields (`{ "ok": false, "message": "...", "errors": {} }`)
-- `413`: request body exceeds 16 KB
-- `429`: the client address exceeded three requests per ten minutes; includes `Retry-After`
-- `502`: SMTP delivery failed
-- `503`: SMTP settings are missing or invalid
+- **M.Sc. Computer Science** — Imam Reza International University, 2021–2024
+- **B.Sc. Computer Science** — Sadjad University of Technology, 2015–2019
 
-The rate limiter is in-memory and therefore applies per running server process. For multi-instance deployment, place a shared rate limiter in front of this endpoint. Contact submissions are retained in the destination mailbox; there is no database or public submissions endpoint.
+## Selected work
 
-## Production build
+Checkout modernization · E-Office & Scheduler · Pars Center marketplace · Saiwa AI pricing platform
 
-```sh
-npm run build
-npm run preview
-```
+## Connect
 
-The project uses SvelteKit's auto adapter. Select a platform-specific adapter if your deployment target requires one.
+[LinkedIn](https://www.linkedin.com/in/ali-bayat-mokhtari-4b38b9139/) · [GitHub](https://github.com/alibayatmokhtari) · [Email](mailto:ali.bayatmokhtari96@gmail.com)
+
+## Portfolio
+
+[Visit my portfolio](https://alibayatmokhtari.github.io/alibayatmokhtari/) · This site is built with SvelteKit and deployed to GitHub Pages. See [contact API and local development notes](docs/contact-api.md).

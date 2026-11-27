@@ -1,3 +1,7 @@
+<script lang="ts">
+  import { asset } from "$app/paths";
+</script>
+
 <section class="hero section-wrap">
   <div class="hero-copy">
     <p class="eyebrow">
@@ -27,7 +31,7 @@
     <div class="art-orbit orbit-three"></div>
     <div class="portrait-frame">
       <img
-        src="/ali-bayat-mokhtari.jpeg"
+        src={asset("ali-bayat-mokhtari.jpeg")}
         alt="Ali Bayat Mokhtari"
         fetchpriority="high"
       />
