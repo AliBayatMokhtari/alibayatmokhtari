@@ -6,7 +6,6 @@
   <div class="hero-copy">
     <p class="eyebrow">
       <span class="status-dot"></span> SENIOR SOFTWARE ENGINEER
-      <span class="eyebrow-divider">/</span> TEHRAN, IRAN
     </p>
     <h1>
       Building <em>scalable</em><br />products through<br />thoughtful
